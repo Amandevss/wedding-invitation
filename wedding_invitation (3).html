@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CA Ayushi and CA Vishal — Wedding Invitation</title>
+<meta name="description" content="Join us for the wedding celebrations of CA Ayushi and CA Vishal on 24 January 2027 at Roopganaga Hotel and Resort, Indore.">
+<meta property="og:title" content="CA Ayushi &amp; CA Vishal — Shubh Vivah">
+<meta property="og:description" content="Open the doors to celebrate CA Ayushi and CA Vishal.">
+<meta property="og:image" content="https://res.cloudinary.com/fsvloqli/video/upload/so_7.2,c_fill,w_1200,h_630,f_jpg,q_80/v1798231831/haveli.jpg">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#f8ead6">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Imperial+Script&family=Marcellus&family=Rozha+One&family=Tiro+Devanagari+Hindi&display=swap">
+<style>
+:root{--ivory:#fbf1e2;--rani:#8f1450;--wine:#4b1230;--gold:#a8742a;--mari:#e98a15;--night:#2c1a2c;--cream:#fff0d9;--w:min(100vw,calc(100lvh*.6));--t:min(var(--w),calc(100lvh*.47))}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{background:#e9d3b8}
+body{font:17px/1.55 Marcellus,"Tiro Devanagari Hindi",Georgia,serif;color:var(--wine);overflow-x:clip;-webkit-font-smoothing:antialiased}
+.stage{position:fixed;top:0;left:50%;width:var(--w);height:100lvh;transform:translateX(-50%);overflow:hidden;background:linear-gradient(#f9ebd9,#f3dcc2);box-shadow:0 0 60px rgba(75,18,48,.18)}
+.stage video,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage canvas{pointer-events:none}
+.card{position:absolute;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 7svh) 26px 0;text-align:center;visibility:hidden}
+.card::before{content:"";position:absolute;inset:-6% -20% -14%;z-index:-1;background:radial-gradient(closest-side,rgba(255,246,230,.88),rgba(255,246,230,.55) 55%,transparent)}
+.card.night{color:var(--cream)}.card.night::before{background:radial-gradient(closest-side,rgba(44,20,38,.6),transparent)}
+.names{font-family:"Imperial Script","Rozha One",cursive;font-size:clamp(48px,calc(var(--t)*.185),104px);line-height:.98;color:var(--rani);padding:.08em .1em}
+.names.long{font-size:clamp(38px,calc(var(--t)*.135),80px)}
+.ca-prefix{font-family:Marcellus,Georgia,serif;font-size:.42em;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);vertical-align:.18em;margin-right:.12em}
+.night .names{color:#ffd894}
+.night .ca-prefix{color:#f5d59c}
+.and{display:block;font:italic 20px/1.5 Marcellus,Georgia,serif;color:var(--gold)}
+.hi{font-family:"Tiro Devanagari Hindi",serif;font-size:27px;line-height:1.5}
+.big{font-size:clamp(21px,calc(var(--t)*.07),36px);line-height:1.2;text-wrap:balance}
+.fn{font-family:"Imperial Script","Rozha One",cursive;font-size:clamp(44px,calc(var(--t)*.15),80px);line-height:1.05;color:var(--rani)}
+.night .fn{color:#ffd894}
+.small{font-size:clamp(15px,calc(var(--t)*.042),18px);text-wrap:balance}.bless .big{font-size:clamp(20px,calc(var(--t)*.055),28px)}.bless p{max-width:270px;margin-inline:auto}.bless .gap{margin-top:9px}.gap{margin-top:12px}
+.two .fn{font-size:clamp(38px,calc(var(--t)*.11),60px)}
+.hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 13svh);text-align:center}
+.hint span{display:inline-block;padding:10px 22px;border-radius:99px;background:rgba(255,246,230,.93);color:var(--rani);box-shadow:0 6px 24px rgba(75,18,48,.22)}
+.hint i{display:block;width:1px;height:34px;margin:10px auto 0;background:var(--rani);transform-origin:top;animation:drip 1.8s infinite}
+@keyframes drip{0%{transform:scaleY(0)}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+.load{position:fixed;inset:0;z-index:9;display:grid;place-content:center;justify-items:center;gap:18px;background:var(--ivory);transition:opacity .9s,visibility .9s}
+.load.done{opacity:0;visibility:hidden}
+.load b{font:500 54px/1.1 Cinzel,Marcellus,Georgia,serif;letter-spacing:.18em;color:var(--rani)}
+.load u{display:block;width:150px;height:2px;background:#e7d2b4}.load s{display:block;height:100%;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left}
+.song{position:fixed;z-index:5;right:max(16px,calc(50vw - var(--w)/2 + 16px));bottom:calc(env(safe-area-inset-bottom) + 18px);width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,246,230,.93);color:var(--rani);font-size:20px;box-shadow:0 4px 18px rgba(75,18,48,.25);cursor:pointer}
+.song[aria-pressed="true"]{background:var(--rani);color:#fff6e6}
+.sheet{position:relative;z-index:2;width:var(--w);margin:0 auto;text-align:center}
+.arch{display:block;width:100%;margin-bottom:-1px}
+.paper{background:var(--ivory);padding:8px 24px 72px}
+.paper section{padding:44px 0 8px}
+h2{font:400 clamp(44px,calc(var(--w)*.13),68px)/1.05 "Imperial Script","Rozha One",cursive;color:var(--rani);margin-bottom:14px}
+.toran{display:block;width:100%;height:46px;margin:34px 0 0}.paper .toran{width:calc(100% + 48px);margin-inline:-24px}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.count b{display:block;font-weight:400;font-size:clamp(36px,calc(var(--w)*.11),58px);line-height:1.1;font-variant-numeric:tabular-nums;color:var(--rani)}
+.count span{font-size:15px}
+.list{text-align:left;display:grid;gap:18px}
+.list li{list-style:none;display:grid;grid-template-columns:62px 1fr;gap:16px;align-items:start}
+.list time{background:var(--rani);color:#fff6e6;border-radius:31px 31px 8px 8px;text-align:center;padding:14px 4px 8px;line-height:1.1;font-size:14px}
+.list time b{display:block;font-weight:400;font-size:26px}
+.list h3{font-weight:400;font-size:22px;line-height:1.25;color:var(--rani)}
+ul{padding:0}
+.photos{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding-inline:24px;scrollbar-width:none}
+.photos img{flex:0 0 74%;aspect-ratio:3/4.3;object-fit:cover;border-radius:999px 999px 14px 14px;scroll-snap-align:center}
+.photos img:only-child{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;margin:14px 4px 0;border:0;border-radius:99px;background:var(--rani);color:#fff6e6;font:inherit;text-decoration:none;cursor:pointer}
+.btn.line{background:none;color:var(--rani);box-shadow:inset 0 0 0 1.5px var(--rani)}
+.btn:focus-visible,.song:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
+form{display:grid;gap:12px;text-align:left}
+label{display:grid;gap:4px;font-size:16px}
+input,select{width:100%;min-height:52px;padding:10px 16px;font:inherit;color:inherit;background:#fffaf1;border:1px solid #d9bd94;border-radius:14px;appearance:none}
+form .btn{margin:6px 0 0}
+.end{background:var(--rani);color:#ffe9cf;padding:60px 26px calc(env(safe-area-inset-bottom) + 72px)}
+.end .names,.end .and{color:#ffd894}.end p{text-wrap:balance}
+@media(prefers-reduced-motion:reduce){.hint i{animation:none}}
+</style>
+</head>
+<body>
+<div class="load" id="load"><b id="mono"></b><u><s id="bar"></s></u></div>
+<div class="stage" id="stage"><video id="film" muted playsinline preload="auto" aria-hidden="true"></video><canvas id="petals" aria-hidden="true"></canvas></div>
+<div id="track"></div>
+<main class="sheet" id="sheet"></main>
+<button class="song" id="song" type="button" aria-label="Toggle soft wedding music" aria-pressed="false">&#9835;</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script>
+/* ============ EDIT ONLY THIS BLOCK. Empty "" or [] = that part disappears. ============ */
+const DATA = {
+  video: "https://res.cloudinary.com/fsvloqli/video/upload/fl_original/v1798231831/haveli.mp4",
+  first:  { name: "CA Ayushi", family: "Daughter of Smt. Rekha & Shri Jitendra Doliya" },
+  second: { name: "CA Vishal", family: "Son of Smt. Sunita & Shri Yogesh Nandwal" },
+  shloka: "॥ श्री गणेशाय नमः ॥",
+  blessings: ["Mother Rekha Doliya & Father Jitendra Doliya", "The Doliya Family"],
+  invite: "cordially invite you to join the wedding celebrations",
+  date: "2027-01-24", time: "20:00", utcOffset: "+05:30",
+  weddingTitle: "Shubh Vivah", weddingNote: "Midnight Pheras",
+  venue: { name: "Roopganaga Hotel and Resort", address: "Bhangarh, Indore", maps: "https://maps.app.goo.gl/YByuLXue9ZFasKgr5?g_st=ac" },
+  functions: [
+    { name: "Ganesh Pujan & Engagement", date: "2027-01-16", time: "",      place: "", dress: "", scene: "day" },
+    { name: "Mata Pujan",                  date: "2027-01-22", time: "09:00", place: "", dress: "", scene: "day" },
+    { name: "Sangeet",                     date: "2027-01-22", time: "19:30", place: "", dress: "", scene: "night" },
+    { name: "Carnival",                    date: "2027-01-23", time: "14:00", place: "", dress: "", scene: "night" }
+  ],
+  story: "", photos: [], notes: [],
+  rsvp: { whatsapp: "", by: "" },
+  music: "",
+  closing: "With love, the Doliya family", hashtag: "",
+  words: { and: "and", blessings: "With the blessings of", open: "Scroll to open the doors", countdown: "Until Shubh Vivah",
+    days: "days", hours: "hours", minutes: "minutes", seconds: "seconds", functions: "The celebrations", dress: "Wear", story: "Our story", photos: "The two of us",
+    venue: "Where", directions: "Get directions", calendar: "Add to calendar", notes: "Good to know", rsvp: "Will you come?", rsvpBy: "Please reply by",
+    yourName: "Your name", answer: "Your answer", guests: "How many of you", yes: "Yes, we will be there", no: "Sorry, we can't make it", send: "Send on WhatsApp", locale: "en-IN" }
+};
+/* ============ ENGINE. Tuned for this film and for phones, change with care. ============ */
+{
+const $ = id => document.getElementById(id), W = DATA.words;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const p = (cls, s) => s ? `<p class="${cls}">${esc(s)}</p>` : "";
+const day = (d, o) => new Date(d + "T12:00:00").toLocaleDateString(W.locale, o);
+const longDay = d => d ? day(d, { weekday: "long", day: "numeric", month: "long" }) : "";
+const clock = t => t ? new Date("2000-01-01T" + t).toLocaleTimeString(W.locale, { hour: "numeric", minute: "2-digit" }) : "";
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const A = DATA.first, B = DATA.second, both = `${A.name} ${W.and} ${B.name}`;
+const order = f => (f.date || "9999") + (f.time || "");
+DATA.functions.sort((a, b) => order(a).localeCompare(order(b)));
+const fmtName = s => {
+  const m = String(s).match(/^(CA)\s+(.+)$/i);
+  return m ? `<span class="ca-prefix">${esc(m[1])}</span>${esc(m[2])}` : esc(s);
+};
+const nameCls = Math.max(A.name.length, B.name.length) > 9 ? "names long" : "names";
+const names = `<div class="${nameCls} write">${fmtName(A.name)}</div><span class="and">${esc(W.and)}</span><div class="${nameCls} write">${fmtName(B.name)}</div>`;
+const coupleNames = `<div class="${nameCls} write">${fmtName(A.name)}</div>${p("small", A.family)}<span class="and gap">${esc(W.and)}</span><div class="${nameCls} write">${fmtName(B.name)}</div>${p("small", B.family)}`;
+document.title = `${both} — Wedding Invitation`;
+$("mono").textContent = `A & V`;
+
+/* 1. cards: every scene of the film has a resting place [from, to] in seconds */
+const sceneOf = f => f.scene || (/reception|after ?party|vidaa?i|griha/i.test(f.name) ? "after"
+  : /haldi|meh[ea]?n?di|pu?o?ja|poojan|tilak|chaak|mayra|bhaat|mandap|ganesh/i.test(f.name) || (f.time && f.time < "17:00") ? "day" : "night");
+const fnHtml = (f, n) => `<div class="fn write">${esc(f.name)}</div>` + p("big", longDay(f.date)) + p("small", [clock(f.time), f.place].filter(Boolean).join(", ")) + (n > 1 ? "" : p("small", f.dress && `${W.dress}: ${f.dress}`));
+const fnCards = s => { const l = DATA.functions.filter(f => sceneOf(f) === s), n = l.length > 4 ? 2 : 1, out = [];
+  for (let i = 0; i < l.length; i += n) out.push(l.slice(i, i + n).map(f => fnHtml(f, n)).join('<div class="gap"></div>')); return { list: out, two: n > 1 }; };
+const D = fnCards("day"), N = fnCards("night"), R = fnCards("after");
+const blessed = DATA.blessings.length ? p("small", W.blessings) + DATA.blessings.map(b => p("big gap", b)).join("") : "";
+const couple = (blessed ? "" : p("small", DATA.invite)) + coupleNames;
+const wedding = `<div class="fn write">${esc(DATA.weddingTitle)}</div>` + p("big", longDay(DATA.date)) + p("small", DATA.weddingNote || clock(DATA.time)) + p("small gap", DATA.venue.name);
+const SCENES = [
+  { at: [0, .25],       cards: [""] },
+  { at: [3.65, 3.95],   cards: [p("hi", DATA.shloka) + ""] },
+  { at: [6.9, 7.2],    cards: [blessed && `<div class="bless">${blessed}${p("small gap", DATA.invite)}</div>`, couple].filter(Boolean) },
+  { at: [10.17, 10.75], cards: D.list, two: D.two },
+  { at: [13.96, 15.3],  cards: N.list, two: N.two, night: 1 },
+  { at: [17.5, 17.6],   cards: [...R.list, wedding], two: R.two, night: 1 }
+];
+const stage = $("stage"), film = { t: 0 }, HOLD = 58, PACE = 36;
+gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true });
+const tl = gsap.timeline({ defaults: { ease: "none" } });
+let y = 0, last = 0;
+const stops = [0];
+stage.insertAdjacentHTML("beforeend", `<div class="hint" id="hint"><span>${esc(W.open)}</span><i></i></div>`);
+tl.to("#hint", { autoAlpha: 0, duration: 12 }, 2);
+SCENES.forEach((s, i) => {
+  const go = (s.at[0] - last) * PACE;
+  if (i) { tl.to(film, { t: s.at[0], duration: go }, y); y += go; }
+  last = s.at[0];
+  const hold = i ? s.cards.length * HOLD : 14;
+  if (s.cards.length) { tl.to(film, { t: s.at[1], duration: hold }, y); last = s.at[1]; }
+  if (i) s.cards.forEach((html, k) => {
+    const el = document.createElement("div"), at = y + k * HOLD, end = i === SCENES.length - 1 && k === s.cards.length - 1;
+    el.className = "card" + (s.night ? " night" : "") + (s.two ? " two" : ""); el.innerHTML = html; stage.append(el);
+    stops.push(at + HOLD * 0.35);
+    tl.set(el, { visibility: "visible" }, at - 14).fromTo(el, { opacity: 0 }, { opacity: 1, duration: 11 }, at - 14);
+    const kids = [...el.children];
+    tl.fromTo(kids, { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 12, stagger: 2.2, ease: "power2.out" }, at - 12);
+    el.querySelectorAll(".write").forEach((n, j) => tl.fromTo(n, { clipPath: "inset(-20% 100% -20% 0%)" }, { clipPath: "inset(-20% -10% -20% 0%)", duration: 20, ease: "power1.inOut" }, at - 10 + j * 7));
+    if (!end) tl.to(el, { opacity: 0, y: -24, duration: 11 }, at + HOLD - 22).set(el, { visibility: "hidden" }, at + HOLD - 11);
+  });
+  y += hold;
+});
+stops.push(y);
+const snapPoints = stops.map(p => +(p / y).toFixed(4));
+const vh = () => stage.offsetHeight / 100;
+const size = () => $("track").style.height = (y + 100) * vh() + "px"; size();
+ScrollTrigger.create({
+  animation: tl,
+  trigger: "#track",
+  start: "top top",
+  end: () => "+=" + y * vh(),
+  scrub: calm ? true : 1.5,
+  snap: calm ? false : {
+    snapTo: snapPoints,
+    duration: { min: 0.7, max: 1.4 },
+    delay: 0.14,
+    ease: "power3.inOut"
+  }
+});
+let wide = innerWidth; addEventListener("resize", () => { if (innerWidth !== wide) { wide = innerWidth; size(); ScrollTrigger.refresh(); } });
+
+/* 2. film: stream directly and dismiss loader quickly */
+const v = $("film");
+let ready = 0, target = 0, busy = 0;
+const paint = () => {
+  if (!ready || busy) return;
+  const t = Math.max(0, Math.min(v.duration || 18, film.t));
+  if (Math.abs(t - target) < .04) return;
+  target = t; busy = 1; v.currentTime = t;
+};
+tl.eventCallback("onUpdate", paint);
+v.addEventListener("seeked", () => { busy = 0; if (Math.abs(film.t - target) >= .04) paint(); });
+const done = () => {
+  if (ready) return; ready = 1;
+  $("bar").style.transform = "scaleX(1)";
+  $("load").classList.add("done");
+  paint();
+};
+const bar = $("bar");
+bar.style.transition = "transform 1.2s ease-out";
+requestAnimationFrame(() => { bar.style.transform = "scaleX(.85)"; });
+v.src = DATA.video;
+v.addEventListener("loadedmetadata", done, { once: true });
+v.addEventListener("loadeddata", done, { once: true });
+setTimeout(done, 1500);
+
+/* 3. petals: soft ambient canvas particles */
+const cv = $("petals"), ctx = cv.getContext("2d");
+let pw = 0, ph = 0;
+const resizeCv = () => { pw = cv.width = stage.clientWidth; ph = cv.height = stage.clientHeight; };
+resizeCv(); addEventListener("resize", resizeCv);
+const petals = Array.from({ length: calm ? 0 : 18 }, () => ({
+  x: Math.random() * 400, y: Math.random() * 800, r: 3 + Math.random() * 4,
+  s: .35 + Math.random() * .55, d: (Math.random() - .5) * .6, a: Math.random() * Math.PI * 2
+}));
+(function tick() {
+  ctx.clearRect(0, 0, pw, ph);
+  for (const pt of petals) {
+    pt.y += pt.s; pt.x += pt.d + Math.sin(pt.a += .02) * .35;
+    if (pt.y > ph + 12) { pt.y = -12; pt.x = Math.random() * pw; }
+    ctx.save(); ctx.translate(pt.x, pt.y); ctx.rotate(pt.a);
+    ctx.fillStyle = "rgba(247,168,42,.38)";
+    ctx.beginPath(); ctx.ellipse(0, 0, pt.r * 1.3, pt.r * .7, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+  }
+  requestAnimationFrame(tick);
+})();
+
+/* 4. soft Indian wedding tanpura + chime via Web Audio API */
+let audioCtx = null, playing = false, chimeTimer = null;
+const songBtn = $("song");
+function startAudio() {
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    if (!audioCtx) {
+      audioCtx = new AC();
+      // Sa - Pa - Sa' gentle tanpura drone
+      [130.81, 196.0, 261.63].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = idx === 1 ? "triangle" : "sine";
+        osc.frequency.value = freq;
+        gain.gain.value = idx === 0 ? 0.025 : 0.012;
+        osc.connect(gain).connect(audioCtx.destination);
+        osc.start();
+      });
+    }
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    playing = true;
+    songBtn.setAttribute("aria-pressed", "true");
+    const notes = [523.25, 587.33, 659.25, 783.99, 659.25, 523.25];
+    let step = 0;
+    const ring = () => {
+      if (!playing || !audioCtx) return;
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(notes[step % notes.length], now);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(0.022, now + 0.08);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.4);
+      osc.connect(gain).connect(audioCtx.destination);
+      osc.start(now); osc.stop(now + 2.5);
+      step++;
+      chimeTimer = setTimeout(ring, 2100);
+    };
+    ring();
+  } catch (_) {}
+}
+function stopAudio() {
+  playing = false;
+  clearTimeout(chimeTimer);
+  songBtn.setAttribute("aria-pressed", "false");
+  if (audioCtx && audioCtx.state === "running") audioCtx.suspend().catch(() => {});
+}
+songBtn.addEventListener("click", () => (playing ? stopAudio() : startAudio()));
+
+/* 5. invitation sheet below the film */
+const blocks = [];
+if (DATA.date) {
+  blocks.push(`<section><h2>${esc(W.countdown)}</h2><div class="count" id="count"><div><b id="cd">0</b><span>${esc(W.days)}</span></div><div><b id="ch">0</b><span>${esc(W.hours)}</span></div><div><b id="cm">0</b><span>${esc(W.minutes)}</span></div><div><b id="cs">0</b><span>${esc(W.seconds)}</span></div></div></section>`);
+}
+const allFns = [
+  ...DATA.functions,
+  { name: DATA.weddingTitle, date: DATA.date, time: DATA.time, place: DATA.venue.name, dress: DATA.weddingNote }
+].filter(f => f.name && f.date).sort((a, b) => order(a).localeCompare(order(b)));
+if (allFns.length) {
+  const rows = allFns.map(f => {
+    const d = new Date(f.date + "T12:00:00");
+    const m = d.toLocaleDateString(W.locale, { month: "short" });
+    const meta = [clock(f.time), f.place, f.dress].filter(Boolean).join(" · ");
+    return `<li><time>${esc(m)}<b>${esc(d.getDate())}</b></time><div><h3>${esc(f.name)}</h3>${p("small", meta)}</div></li>`;
+  }).join("");
+  blocks.push(`<section><h2>${esc(W.functions)}</h2><ul class="list">${rows}</ul></section>`);
+}
+if (DATA.story) blocks.push(`<section><h2>${esc(W.story)}</h2>${p("small", DATA.story)}</section>`);
+if (DATA.photos.length) {
+  const imgs = DATA.photos.map(src => `<img src="${esc(src)}" alt="${esc(both)}" loading="lazy">`).join("");
+  blocks.push(`<section><h2>${esc(W.photos)}</h2><div class="photos">${imgs}</div></section>`);
+}
+if (DATA.venue.name || DATA.venue.address || DATA.venue.maps) {
+  const mapBtn = DATA.venue.maps ? `<a class="btn" href="${esc(DATA.venue.maps)}" target="_blank" rel="noopener">${esc(W.directions)}</a>` : "";
+  const calHref = `data:text/calendar;charset=utf-8,${encodeURIComponent(
+    `BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VEVENT\r\nSUMMARY:${DATA.weddingTitle} — ${both}\r\nDTSTART:${DATA.date.replace(/-/g, "")}T${(DATA.time || "20:00").replace(":", "")}00\r\nLOCATION:${DATA.venue.name}, ${DATA.venue.address}\r\nEND:VEVENT\r\nEND:VCALENDAR`
+  )}`;
+  blocks.push(`<section><h2>${esc(W.venue)}</h2>${p("big", DATA.venue.name)}${p("small", DATA.venue.address)}<div>${mapBtn}<a class="btn line" href="${calHref}" download="shubh-vivah.ics">${esc(W.calendar)}</a></div></section>`);
+}
+if (DATA.notes.length) {
+  blocks.push(`<section><h2>${esc(W.notes)}</h2><ul class="list">${DATA.notes.map(n => `<li><span>•</span><div>${p("small", n)}</div></li>`).join("")}</ul></section>`);
+}
+if (DATA.rsvp.whatsapp) {
+  const by = DATA.rsvp.by ? p("small", `${W.rsvpBy} ${longDay(DATA.rsvp.by)}`) : "";
+  blocks.push(`<section><h2>${esc(W.rsvp)}</h2>${by}<form id="rsvpForm"><label>${esc(W.yourName)}<input name="name" required></label><label>${esc(W.answer)}<select name="ans"><option value="${esc(W.yes)}">${esc(W.yes)}</option><option value="${esc(W.no)}">${esc(W.no)}</option></select></label><label>${esc(W.guests)}<input type="number" name="guests" min="1" max="20" value="2"></label><button class="btn" type="submit">${esc(W.send)}</button></form></section>`);
+}
+$("sheet").innerHTML =
+  `<svg class="arch" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 Q300 -30 600 90 Z" fill="#fbf1e2"/></svg>` +
+  `<div class="paper">${blocks.join('<svg class="toran" viewBox="0 0 600 46" aria-hidden="true"><path d="M0 8 Q150 42 300 8 T600 8" fill="none" stroke="#a8742a" stroke-width="2"/></svg>')}</div>` +
+  `<footer class="end">${p("hi", DATA.shloka)}<div class="gap"></div>${names}${p("small gap", DATA.closing)}${p("small gap", DATA.hashtag)}</footer>`;
+
+if (DATA.date) {
+  const targetMs = new Date(`${DATA.date}T${DATA.time || "20:00"}:00${DATA.utcOffset || "+05:30"}`).getTime();
+  const updateCount = () => {
+    const diff = Math.max(0, targetMs - Date.now());
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor(diff / 3600000) % 24;
+    const m = Math.floor(diff / 60000) % 60;
+    const s = Math.floor(diff / 1000) % 60;
+    if ($("cd")) { $("cd").textContent = d; $("ch").textContent = h; $("cm").textContent = m; $("cs").textContent = s; }
+  };
+  updateCount(); setInterval(updateCount, 1000);
+}
+const rsvpForm = $("rsvpForm");
+if (rsvpForm) {
+  rsvpForm.addEventListener("submit", e => {
+    e.preventDefault();
+    const fd = new FormData(rsvpForm);
+    const msg = `${both} RSVP — ${fd.get("name")}: ${fd.get("ans")} (${fd.get("guests")})`;
+    const num = DATA.rsvp.whatsapp.replace(/\D/g, "");
+    open(`https://wa.me/${num}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  });
+}
+}
+</script>
+</body>
+</html>
